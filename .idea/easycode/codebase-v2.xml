@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/db/data.sql;D:/tdapi/TD/db/init_db.sql;D:/tdapi/TD/db/schema.sql;D:/tdapi/TD/src/main/java/hei.td/App.java;D:/tdapi/TD/src/main/java/hei.td/Category.java;D:/tdapi/TD/src/main/java/hei.td/DataRetriever.java;D:/tdapi/TD/src/main/java/hei.td/DBConnection.java;D:/tdapi/TD/src/main/java/hei.td/Product.java;D:/tdapi/TD/src/main/java/org/example/Main.java" />
+  </component>
+</project>
